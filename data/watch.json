@@ -1,11 +1,10 @@
 {
- "lastRun": "2026-12-07T01:14:12.283Z",
+ "lastRun": "2026-12-07T23:51:59.252Z",
  "pages": {
   "https://www.federalregister.gov/documents/2026/07/20/2026-14539/public-charge-ground-of-inadmissibility": {
    "hash": "24d8eed30e2a9deca3814ff8f0a3d896862aa45c",
    "changed": "2026-12-03",
-   "checked": "2026-12-07",
-   "pending": "1a6f4ad9615151a93a9577573d10473bd889f510"
+   "checked": "2026-12-07"
   },
   "https://www.uscis.gov/n-400": {
    "hash": "8d80a280735647fdf0023c0279b6558beba059fc",
@@ -55,8 +54,7 @@
   "https://rules.cityofnewyork.us/rule/amendments-to-the-fair-fares-nyc-program/": {
    "hash": "8773a002b724268313e51c1df249fd799f88dcaa",
    "changed": "2026-11-06",
-   "checked": "2026-12-07",
-   "error": "HTTP 403"
+   "checked": "2026-12-07"
   },
   "https://www.tax.ny.gov/pit/credits/empire_state_child_credit.htm": {
    "hash": "44f0ec1b7839f2e3792c7d4a256302fc61f112be",
